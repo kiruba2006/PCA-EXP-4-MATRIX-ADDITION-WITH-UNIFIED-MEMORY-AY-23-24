@@ -526,8 +526,13 @@ int main(int argc, char **argv)
 
 ## OUTPUT:
 
+<img width="760" height="627" alt="Screenshot 2026-11-23 090950" src="https://github.com/user-attachments/assets/8001a37b-3033-4e98-9c09-da6a94a71769" />
 
+<img width="820" height="630" alt="Screenshot 2026-11-23 090958" src="https://github.com/user-attachments/assets/c219247e-3f24-40fa-aa06-b18cafba5214" />
 
+<img width="843" height="630" alt="Screenshot 2026-11-23 091007" src="https://github.com/user-attachments/assets/a0fdc6fa-3c00-4016-aeec-69df85be71e9" />
+
+<img width="806" height="652" alt="Screenshot 2026-11-23 091016" src="https://github.com/user-attachments/assets/c79dd15c-1308-45d6-910e-4a283de199fb" />
 
 ## RESULT:
 Thus the program has been executed by using unified memory. It is observed that removing memset function has given more time.
